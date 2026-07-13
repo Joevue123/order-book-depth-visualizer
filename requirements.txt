@@ -1,0 +1,4 @@
+alpaca-py
+flask
+flask-sock
+python-dotenv
